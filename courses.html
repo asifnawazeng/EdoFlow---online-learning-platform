@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Courses – EdoFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">EdoFlow</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Filter Bar -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-4">
+                    <input type="text" id="searchInput" class="form-control" placeholder="Search courses..." />
+                </div>
+                <div class="col-md-4">
+                    <select id="categoryFilter" class="form-select">
+                        <option value="">All Categories</option>
+                        <option value="Development">Development</option>
+                        <option value="Design">Design</option>
+                        <option value="Business">Business</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <select id="levelFilter" class="form-select">
+                        <option value="">All Levels</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Explore Our Courses</h2>
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                <button class="btn btn-outline-primary btn-sm filter-btn active" data-filter="all">All</button>
+                <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="development">Development</button>
+                <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="design">Design</button>
+                <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="business">Business</button>
+                <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="data">Data</button>
+                <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="marketing">Marketing</button>
+            </div>
+
+            <div class="row" id="courseList">
+                <!-- Sample course card -->
+                <div class="col-md-6 col-lg-4 course-card" data-category="development" data-level="beginner">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/web-bootcame.png" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Development Bootcamp</h5>
+
+                            <!-- ⭐ Rating -->
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Master HTML, CSS, and JavaScript from scratch with real projects.</p>
+
+                            <!-- 🔖 Tags -->
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">HTML</span>
+                                <span class="badge bg-success me-1">CSS</span>
+                                <span class="badge bg-info me-1">JavaScript</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Add more dummy cards with categories and levels -->
+                <div class="col-md-6 col-lg-4 mb-4 course-card" data-category="Design" data-level="Beginner">
+                    <div class="card h-100 shadow-sm">
+                        <img src="image/UI-UX.png" class="card-img-top" alt="Design">
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design Essentials</h5>
+
+                            <!-- ⭐ Rating -->
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Learn wireframes and prototypes.</p>
+
+                            <!-- 🔖 Tags -->
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Design</span>
+                                <span class="badge bg-success me-1">Beginner</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4 course-card" data-category="Business" data-level="Intermediate">
+                    <div class="card h-100 shadow-sm">
+                        <img src="image/business.jpg" class="card-img-top" alt="Business">
+                        <div class="card-body">
+                            <h5 class="card-title">Entrepreneurship 101</h5>
+
+                            <!-- ⭐ Rating -->
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Turn ideas into business.</p>
+                            <!-- 🔖 Tags -->
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Business</span>
+                                <span class="badge bg-success me-1">Intermediate</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4 course-card my-3" data-category="Data Science" data-level="Advanced">
+                    <div class="card h-100 shadow-sm">
+                        <img src="image/python.png" class="card-img-top" alt="Python">
+                        <div class="card-body">
+                            <h5 class="card-title">Python for Data Science</h5>
+
+                            <!-- ⭐ Rating -->
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Learn data analysis with Python.</p>
+
+                            <!-- 🔖 Tags -->
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Data Science</span>
+                                <span class="badge bg-success me-1">Advanced</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm mt-3">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="col-md-6 col-lg-4 course-card" data-category="business" data-level="intermediate">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/leader.jpg" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Business Leadership & Strategy</h5>
+
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(3.5)</small>
+                            </div>
+
+                            <p class="card-text">Learn how to lead teams and drive strategy in modern organizations.</p>
+
+                            <div class="mb-3">
+                                <span class="badge bg-dark me-1">Leadership</span>
+                                <span class="badge bg-primary me-1">Strategy</span>
+                                <span class="badge bg-success me-1">Business</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="col-md-6 col-lg-4 course-card" data-category="data" data-level="advanced">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/analyst.jpg" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Data Analytics with Excel & SQL</h5>
+
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Analyze data, build dashboards, and extract insights using Excel & SQL.
+                            </p>
+
+                            <div class="mb-3">
+                                <span class="badge bg-info me-1">Excel</span>
+                                <span class="badge bg-success me-1">SQL</span>
+                                <span class="badge bg-warning text-dark me-1">Data</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="col-md-6 col-lg-4 course-card my-3" data-category="marketing" data-level="beginner">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/marketing.jpg" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Digital Marketing Masterclass</h5>
+
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(2.5)</small>
+                            </div>
+
+                            <p class="card-text">Grow your audience and business through social media, SEO & ads.</p>
+
+                            <div class="mb-3">
+                                <span class="badge bg-danger me-1">SEO</span>
+                                <span class="badge bg-primary me-1">Social Media</span>
+                                <span class="badge bg-success me-1">Ads</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="col-md-6 col-lg-4 course-card my-3" data-category="business" data-level="intermediate">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/leader.jpg" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Business Leadership & Strategy</h5>
+
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(3.5)</small>
+                            </div>
+
+                            <p class="card-text">Learn how to lead teams and drive strategy in modern organizations.</p>
+
+                            <div class="mb-3">
+                                <span class="badge bg-dark me-1">Leadership</span>
+                                <span class="badge bg-primary me-1">Strategy</span>
+                                <span class="badge bg-success me-1">Business</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="col-md-6 col-lg-4 course-card my-3" data-category="data" data-level="advanced">
+                    <div class="card shadow-sm h-100">
+                        <img src="image/analyst.jpg" class="card-img-top" alt="Course Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Data Analytics with Excel & SQL</h5>
+
+                            <div class="mb-2 text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <small class="text-muted">(4.0)</small>
+                            </div>
+
+                            <p class="card-text">Analyze data, build dashboards, and extract insights using Excel & SQL.
+                            </p>
+
+                            <div class="mb-3">
+                                <span class="badge bg-info me-1">Excel</span>
+                                <span class="badge bg-success me-1">SQL</span>
+                                <span class="badge bg-warning text-dark me-1">Data</span>
+                            </div>
+
+                            <a href="course-details.html" class="btn btn-outline-primary btn-sm">View Course</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Footer Section -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row text-center text-md-start">
+
+                <!-- Logo + Intro -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">EdoFlow</h5>
+                    <p>Empowering learners with modern skills for tomorrow's world.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="courses.html" class="text-white text-decoration-none">Courses</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="login.html" class="text-white text-decoration-none">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- FAQ Links -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold">FAQs</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal1">How to enroll?</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal2">Are the courses free?</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal3">How do I track progress?</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Contact</h6>
+                    <p>Email: support@edoflow.com</p>
+                    <p>Phone: +123-456-7890</p>
+                </div>
+
+                <!-- Social + Newsletter -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Follow Us</h6>
+                    <div class="mb-2">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form>
+                        <input type="email" class="form-control form-control-sm mb-2" placeholder="Subscribe email">
+                        <button type="submit" class="btn btn-sm btn-primary w-100">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <hr class="border-light" />
+            <p class="text-center mb-0 small">© 2025 EdoFlow. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- ================================================================================================= -->
+
+
+    <!-- FAQ Modal 1 -->
+    <div class="modal fade" id="faqModal1" tabindex="-1" aria-labelledby="faqModal1Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="faqModal1Label">How to enroll?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Browse our course catalog, click on your desired course, and then press "Enroll Now" to join and
+                    start learning!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal 2 -->
+    <div class="modal fade" id="faqModal2" tabindex="-1" aria-labelledby="faqModal2Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="faqModal2Label">Are the courses free?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Many of our beginner-level courses are completely free. Premium or advanced tracks may require a
+                    subscription.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal 3 -->
+    <div class="modal fade" id="faqModal3" tabindex="-1" aria-labelledby="faqModal3Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="faqModal3Label">How do I track progress?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Once enrolled, you’ll see a dashboard with course progress bars, completion status, and upcoming
+                    lessons.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Script for Filtering -->
+    <script>
+        const searchInput = document.getElementById("searchInput");
+        const categoryFilter = document.getElementById("categoryFilter");
+        const levelFilter = document.getElementById("levelFilter");
+        const courseCards = document.querySelectorAll(".course-card");
+
+        function filterCourses() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedCategory = categoryFilter.value;
+            const selectedLevel = levelFilter.value;
+
+            courseCards.forEach(card => {
+                const title = card.querySelector(".card-title").textContent.toLowerCase();
+                const description = card.querySelector(".card-text").textContent.toLowerCase();
+                const category = card.dataset.category;
+                const level = card.dataset.level;
+
+                const matchesSearch = title.includes(searchTerm) || description.includes(searchTerm);
+                const matchesCategory = !selectedCategory || category === selectedCategory;
+                const matchesLevel = !selectedLevel || level === selectedLevel;
+
+                if (matchesSearch && matchesCategory && matchesLevel) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+
+
+
+        searchInput.addEventListener("input", filterCourses);
+        categoryFilter.addEventListener("change", filterCourses);
+        levelFilter.addEventListener("change", filterCourses);
+    </script>
+
+    <script>
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const coursecards = document.querySelectorAll(".course-card");
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                // Remove active class
+                filterButtons.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+
+                const category = btn.getAttribute("data-filter");
+
+                coursecards.forEach(card => {
+                    const cardCategory = card.getAttribute("data-category");
+
+                    if (category === "all" || cardCategory === category) {
+                        card.style.display = "block";
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+            });
+        });
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

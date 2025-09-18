@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - EdoFlow</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ✅ Navbar (reuse your own from index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">EdoFlow</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✅ Hero Section -->
+    <header class="py-5 bg-primary text-white text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Contact Us</h1>
+            <p class="lead">We’d love to hear from you — whether you're a learner, instructor, or partner.</p>
+        </div>
+    </header>
+
+    <!-- ✅ Contact Form & Info -->
+    <section class="py-5 bg-light" id="contact">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="bg-white p-5 rounded shadow">
+                        <h2 class="mb-4 text-center text-primary">Get in Touch</h2>
+                        <form id="contact-form" action="https://formspree.io/f/mrbloeaa" method="POST">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Your Name</label>
+                                <input type="text" class="form-control" id="name" name="name"
+                                    placeholder="Enter your name..." required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Your Email</label>
+                                <input type="email" class="form-control" id="email" name="email"
+                                    placeholder="email@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" name="subject"
+                                    placeholder="Let's work together" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="5"
+                                    placeholder="Type your message here..." required></textarea>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                            </div>
+                        </form>
+
+
+                        <div id="form-alert" class="alert alert-success mt-3 d-none" role="alert">
+                            Your message was sent successfully!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container-fluid">
+        <div class="container">
+            <!-- Google Map Embed -->
+            <div class="mt-5">
+                <h4 class="mb-3 text-primary">Our Location</h4>
+                <div class="ratio ratio-16x9 shadow rounded">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609934645!2d72.7411002!3d33.6844226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf6578e42aa1%3A0x52be371e9e1a2052!2sIslamabad!5e0!3m2!1sen!2s!4v1692930412303!5m2!1sen!2s"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" class="rounded">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ✅ Footer Section -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row text-center text-md-start">
+
+                <!-- Logo + Intro -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">EdoFlow</h5>
+                    <p>Empowering learners with modern skills for tomorrow's world.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="courses.html" class="text-white text-decoration-none">Courses</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="login.html" class="text-white text-decoration-none">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- FAQ Links -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold">FAQs</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal1">How to enroll?</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal2">Are the courses free?</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal"
+                                data-bs-target="#faqModal3">How do I track progress?</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Contact</h6>
+                    <p>Email: support@edoflow.com</p>
+                    <p>Phone: +123-456-7890</p>
+                </div>
+
+                <!-- Social + Newsletter -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Follow Us</h6>
+                    <div class="mb-2">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <form>
+                        <input type="email" class="form-control form-control-sm mb-2" placeholder="Subscribe email">
+                        <button type="submit" class="btn btn-sm btn-primary w-100">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <hr class="border-light" />
+            <p class="text-center mb-0 small">© 2025 EdoFlow. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- FAQ Modal 1 -->
+    <div class="modal fade" id="faqModal1" tabindex="-1" aria-labelledby="faqModal1Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="faqModal1Label">How to enroll?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Browse our course catalog, click on your desired course, and then press "Enroll Now" to join and
+                    start learning!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal 2 -->
+    <div class="modal fade" id="faqModal2" tabindex="-1" aria-labelledby="faqModal2Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="faqModal2Label">Are the courses free?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Many of our beginner-level courses are completely free. Premium or advanced tracks may require a
+                    subscription.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal 3 -->
+    <div class="modal fade" id="faqModal3" tabindex="-1" aria-labelledby="faqModal3Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="faqModal3Label">How do I track progress?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Once enrolled, you’ll see a dashboard with course progress bars, completion status, and upcoming
+                    lessons.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById("contact-form");
+        const alertBox = document.getElementById("form-alert");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault(); // prevent instant redirect
+
+            const formData = new FormData(form);
+
+            fetch(form.action, {
+                method: "POST",
+                body: formData,
+                headers: {
+                    Accept: "application/json"
+                }
+            }).then(response => {
+                if (response.ok) {
+                    alertBox.classList.remove("d-none");
+                    form.reset();
+
+                    // Hide alert after 5 seconds
+                    setTimeout(() => {
+                        alertBox.classList.add("d-none");
+                    }, 5000);
+                }
+            });
+        });
+    </script>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript (Form Alert Only) -->
+    <script>
+        const contactForm = document.getElementById('contactForm');
+        const responseMsg = document.getElementById('responseMsg');
+
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            responseMsg.innerHTML = '<div class="alert alert-success">Message sent successfully! (This is a demo alert.)</div>';
+            setTimeout(() => {
+                responseMsg.innerHTML = '';
+                contactForm.reset();
+            }, 5000);
+        });
+    </script>
+</body>
+
+</html>

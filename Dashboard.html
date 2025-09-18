@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduFlow - Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+
+</head>
+
+<body>
+
+    <!-- ✅ Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">EdoFlow</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- 🧾 Dashboard Main Content -->
+    <main class="py-5 bg-light">
+        <div class="container">
+            <!-- Welcome Message -->
+            <div class="mb-5 text-center">
+                <h2 id="greeting">Welcome back, Asif 👋</h2>
+                <p class="text-muted">Here’s your learning progress and upcoming lessons.</p>
+
+                <!-- ✅ Add alert here -->
+                <div id="progressAlert" class="alert alert-success d-none text-center" role="alert">
+                    🎉 Congratulations! You’ve completed a course!
+                </div>
+            </div>
+
+            <!-- 📊 Summary Stats -->
+            <section class="mb-5">
+                <div class="row text-center g-4">
+                    <div class="col-md-4">
+                        <div class="bg-white shadow rounded p-4">
+                            <h4 class="text-primary mb-1">4</h4>
+                            <p class="mb-0">Courses Enrolled</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white shadow rounded p-4">
+                            <h4 class="text-success mb-1">2</h4>
+                            <p class="mb-0">Courses Completed</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white shadow rounded p-4">
+                            <h4 class="text-warning mb-1">65%</h4>
+                            <p class="mb-0">Average Progress</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- 🧭 Course Filter Tabs -->
+            <ul class="nav nav-tabs mb-4" id="courseTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all"
+                        type="button" role="tab">
+                        All Courses
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="inprogress-tab" data-bs-toggle="tab" data-bs-target="#inprogress"
+                        type="button" role="tab">
+                        In Progress
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="completed-tab" data-bs-toggle="tab" data-bs-target="#completed"
+                        type="button" role="tab">
+                        Completed
+                    </button>
+                </li>
+            </ul>
+
+            <!-- 🎯 Tab Content -->
+            <div class="tab-content" id="courseTabContent">
+                <!-- 🔹 All Courses -->
+                <div class="tab-pane fade show active" id="all" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Web Development Bootcamp</h5>
+                                    <p class="card-text">In Progress • 60% complete</p>
+                                    <div class="progress mb-2">
+                                        <div class="progress-bar bg-success" style="width: 60%;">60%</div>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-primary btn-sm">Continue</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Python for Beginners</h5>
+                                    <p class="card-text">Completed</p>
+                                    <div class="progress mb-2">
+                                        <div class="progress-bar bg-success" style="width: 100%;">100%</div>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-secondary btn-sm disabled">Completed</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 🔸 In Progress -->
+                <div class="tab-pane fade" id="inprogress" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Web Development Bootcamp</h5>
+                                    <p class="card-text">60% complete</p>
+                                    <div class="progress mb-2">
+                                        <div class="progress-bar bg-success" style="width: 60%;">60%</div>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-primary btn-sm">Continue</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ✅ Completed -->
+                <div class="tab-pane fade" id="completed" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">Python for Beginners</h5>
+                                    <p class="card-text">Completed</p>
+                                    <div class="progress mb-2">
+                                        <div class="progress-bar bg-success" style="width: 100%;">100%</div>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-secondary btn-sm disabled">Completed</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Enrolled Courses -->
+            <section class="mb-5">
+                <h4>📚 Your Enrolled Courses</h4>
+                <div class="mb-4">
+                    <input type="text" id="courseSearch" class="form-control" placeholder="Search your courses..." />
+                </div>
+
+                <div class="row g-4 mt-3">
+                    <div class="col-md-6 col-lg-4 course-card">
+                        <div class="card shadow h-100">
+                            <img src="image/web-bootcame.png" class="card-img-top" alt="Course Image">
+                            <div class="card-body">
+                                <h5 class="card-title">Web Development Bootcamp</h5>
+                                <p class="card-text">Progress:</p>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-success" style="width: 75%">75%</div>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm">Continue Learning</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 2 -->
+                    <div class="col-md-6 col-lg-4 course-card">
+                        <div class="card shadow h-100">
+                            <img src="image/UI-UX.png" class="card-img-top" alt="Course Image">
+                            <div class="card-body">
+                                <h5 class="card-title">UI/UX Design Essentials</h5>
+                                <p class="card-text">Progress:</p>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-info" style="width: 45%">45%</div>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm">Continue Learning</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 3 -->
+                    <div class="col-md-6 col-lg-4 course-card">
+                        <div class="card shadow h-100 border-success">
+                            <img src="image/python.png" class="card-img-top" alt="Course Image">
+                            <div class="card-body">
+                                <h5 class="card-title">Python for Beginners</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <p class="mb-0">Completed</p>
+                                    <span class="badge bg-success">100%</span>
+                                </div>
+                                <div class="progress mb-2">
+                                    <div class="progress-bar bg-success" style="width: 100%"></div>
+                                </div>
+                                <a href="#" class="btn btn-success btn-sm disabled">Completed</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more courses here -->
+                </div>
+            </section>
+
+            <!-- 🕒 Upcoming Lessons -->
+            <section class="my-5">
+                <h4 class="mb-4">📅 Upcoming Lessons</h4>
+                <ul class="list-group">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fas fa-play-circle text-primary me-2"></i>
+                            JavaScript Loops <small class="text-muted d-block">Web Development Bootcamp</small>
+                        </div>
+                        <span class="badge bg-primary">Tomorrow, 10:00 AM</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fas fa-pen-ruler text-success me-2"></i>
+                            Wireframing Basics <small class="text-muted d-block">UI/UX Design</small>
+                        </div>
+                        <span class="badge bg-secondary">Friday, 2:30 PM</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <i class="fas fa-code text-warning me-2"></i>
+                            Python Functions <small class="text-muted d-block">Python for Beginners</small>
+                        </div>
+                        <span class="badge bg-warning text-dark">Next Week</span>
+                    </li>
+                </ul>
+            </section>
+
+
+            <!-- Calender  -->
+            <section class="my-5">
+                <h4 class="mb-3">📅 Calendar</h4>
+                <div class="card shadow-sm p-4">
+                    <div id="calendar-header" class="text-center fw-bold mb-3"></div>
+                    <div class="d-grid fw-semibold text-muted text-center mb-2"
+                        style="grid-template-columns: repeat(7, 1fr);">
+                        <div>Sun</div>
+                        <div>Mon</div>
+                        <div>Tue</div>
+                        <div>Wed</div>
+                        <div>Thu</div>
+                        <div>Fri</div>
+                        <div>Sat</div>
+                    </div>
+                    <div id="calendar-grid" class="d-grid text-center"
+                        style="grid-template-columns: repeat(7, 1fr); gap: 6px;">
+                        <!-- JS will insert days here -->
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- 📊 Progress Overview -->
+            <section class="my-5">
+                <h4 class="mb-4">📊 Course Progress</h4>
+
+                <div class="card shadow-sm p-4 mb-3">
+                    <h6 class="mb-2">Web Development Bootcamp</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" style="width: 75%">75%</div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm p-4 mb-3">
+                    <h6 class="mb-2">UI/UX Design Essentials</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" style="width: 45%">45%</div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm p-4 mb-3">
+                    <h6 class="mb-2">Python for Beginners</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" style="width: 60%">60%</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- ❓ FAQ Section -->
+<section class="py-5 bg-light" id="faq">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    
+    <div class="accordion" id="faqAccordion">
+
+      <!-- FAQ 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeadingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne">
+            How do I enroll in a course?
+          </button>
+        </h2>
+        <div id="faqCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Just create a free account and click "Enroll" on any course page.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeadingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo">
+            Are the courses free?
+          </button>
+        </h2>
+        <div id="faqCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Many beginner courses are free. Premium content may require a one-time fee.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeadingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree">
+            Can I contact instructors?
+          </button>
+        </h2>
+        <div id="faqCollapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, visit an instructor’s profile page to find contact links or messaging options.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeadingFour">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour">
+            How do I reset my password?
+          </button>
+        </h2>
+        <div id="faqCollapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Go to the login page and click "Forgot Password" to receive reset instructions.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+     <!-- ✅ New EduFlow Footer -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <!-- 🌟 EduFlow Info -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="fw-bold">EduFlow</h5>
+        <p>Empowering learners with modern skills for tomorrow's world.</p>
+      </div>
+
+      
+      <!-- 📚 Courses -->
+      <div class="col-6 col-md-2 mb-4">
+        <h6 class="fw-semibold">Courses</h6>
+        <ul class="list-unstyled">
+          <li><a href="courses.html" class="text-white text-decoration-none">All Courses</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Web Development</a></li>
+          <li><a href="#" class="text-white text-decoration-none">UI/UX Design</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Python</a></li>
+        </ul>
+      </div>
+
+      <!-- 🧰 Resources -->
+      <div class="col-6 col-md-2 mb-4">
+        <h6 class="fw-semibold">Resources</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Student Reviews</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Success Stories</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Top Instructors</a></li>
+          <li><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- 🛠 Support -->
+      <div class="col-6 col-md-2 mb-4">
+        <h6 class="fw-semibold">Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Help Center</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Terms of Use</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- 📬 Stay Connected -->
+      <div class="col-6 col-md-3 mb-4">
+        <h6 class="fw-semibold">Social Link</h6>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f text-white me-2"></i></a>
+          <a href="#"><i class="fab fa-twitter text-white me-2"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in text-white"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light" />
+    <p class="text-center mb-0">&copy; 2025 EduFlow. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    
+
+
+    <!-- =========================================================================================================
+ ============================================================================================================= -->
+
+
+
+
+
+    <script>
+        //   Calender logic 
+        const lessons = [
+            { day: 7, title: "JS Project Review" },
+            { day: 14, title: "UI/UX Case Study" },
+            { day: 21, title: "Final Quiz Prep" }
+        ];
+
+
+        const monthNames = ["January", "February", "March", "April", "May", "June",
+            "July", "August", "September", "October", "November", "December"];
+
+        const today = new Date();
+        const month = today.getMonth();
+        const year = today.getFullYear();
+
+        const calendarHeader = document.getElementById("calendar-header");
+        const calendarGrid = document.getElementById("calendar-grid");
+
+        // Set the header
+        calendarHeader.textContent = `${monthNames[month]} ${year}`;
+
+        // Get the first day of the month (0 = Sunday)
+        const firstDay = new Date(year, month, 1).getDay();
+
+        // Total days in current month
+        const totalDays = new Date(year, month + 1, 0).getDate();
+
+        // Clear grid
+        calendarGrid.innerHTML = "";
+
+        // Fill empty cells before the 1st
+        for (let i = 0; i < firstDay; i++) {
+            const emptyCell = document.createElement("div");
+            calendarGrid.appendChild(emptyCell);
+        }
+
+        // Fill in the days
+        for (let day = 1; day <= totalDays; day++) {
+            const cell = document.createElement("div");
+            cell.className = "p-2 bg-light rounded position-relative";
+
+            // Check if this day has a lesson
+            const lesson = lessons.find(l => l.day === day);
+
+            if (lesson) {
+                const link = document.createElement("a");
+                link.href = "#";
+                link.setAttribute("data-bs-toggle", "tooltip");
+                link.setAttribute("title", lesson.title);
+                link.className = "text-dark text-decoration-none";
+
+                link.innerHTML = `
+      <span class="position-relative">${day}
+        <span class="badge bg-success position-absolute top-0 start-100 translate-middle p-1 border border-light rounded-circle">
+          <span class="visually-hidden">New alerts</span>
+        </span>
+      </span>
+    `;
+
+                cell.appendChild(link);
+            } else {
+                cell.textContent = day;
+            }
+
+            // Highlight today
+            if (day === today.getDate()) {
+                cell.classList.add("bg-primary", "text-white");
+            }
+
+            calendarGrid.appendChild(cell);
+        }
+    </script>
+
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltipTriggerList.forEach(el => new bootstrap.Tooltip(el));
+    </script>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript/main.js"></script>
+    <script src="javascript/dashboard.js"></script>
+</body>
+
+</html>
